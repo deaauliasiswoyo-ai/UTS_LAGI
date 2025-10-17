@@ -66,6 +66,31 @@ app.delete("/books/:id", (req, res) => {
   res.json({ message: "Book deleted" });
 });
 
+// ...existing code...
+
+// Route index
+app.get("/", (req, res) => {
+  res.send("Ini halaman index");
+});
+
+// Route student
+app.get("/student", (req, res) => {
+  res.send("Ini halaman student");
+});
+
+// Menampilkan semua routes di terminal
+app._router.stack
+  .filter(r => r.route)
+  .forEach(r => {
+    const methods = Object.keys(r.route.methods).join(', ').toUpperCase();
+    console.log(`${methods} ${r.route.path}`);
+  });
+
+// ...existing code...
+app.listen(PORT, () => {
+  console.log(`Server running at http://localhost:${PORT}`);
+});
+
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
