@@ -14,22 +14,22 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
-model Books {
-  id        Int    @id @default(autoincrement())
-  title     String @db.LongText
-  author    String @db.LongText
-  publisher String @db.LongText
-  year      Int
-}
+// model Books {
+//   id        Int    @id @default(autoincrement())
+//   title     String @db.LongText
+//   author    String @db.LongText
+//   publisher String @db.LongText
+//   year      Int
+// }
 
-model User {
-  id Int @id @default(autoincrement())
-  username String @db.VarChar(255)
-  email String @db.VarChar(255)
-  password String @db.VarChar(255)
+// model User {
+//   id Int @id @default(autoincrement())
+//   username String @db.VarChar(255)
+//   email String @db.VarChar(255)
+//   password String @db.VarChar(255)
 
-  @@map("users")
-}
+//   @@map("users")
+// }
 
 model Buyers {
   id              Int        @id @default(autoincrement())
