@@ -34,7 +34,7 @@ exports.login = async (req, res) => {
   const { email, password } = req.body;
 
   // contoh login sederhana (bisa diganti nanti dengan DB check)
-  if (email === "Dea@gmail.com" && password === "123456") {
+  if (email === "SUHDI@gmail.com" && password === "1405") {
     // role default = admin
     const token = jwt.sign(
       { email, role: "admin" },
